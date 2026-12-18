@@ -1,0 +1,105 @@
+/* PunKard のポリシーのページ。アプリと同じ色（紙・墨・ミント）と、端末の標準の書体 */
+:root {
+  --paper: #F6F3EC;
+  --ink: #111111;
+  --ink-soft: #55534F;
+  --mint: #1FCB9F;
+  --line: #DCD8CE;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+    "Noto Sans CJK JP", "Noto Sans JP", "Yu Gothic", Roboto, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+header.site, main, footer.site {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+header.site { padding-top: 28px; padding-bottom: 8px; }
+.logo img { display: block; height: 36px; width: auto; }
+
+main { padding-bottom: 48px; }
+
+h1 {
+  font-size: 1.7rem;
+  line-height: 1.4;
+  font-weight: 900;
+  margin: 24px 0 8px;
+}
+
+h2 {
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin: 40px 0 8px;
+  padding-left: 12px;
+  border-left: 4px solid var(--mint);
+}
+
+h3 { font-size: 1.05rem; font-weight: 800; margin: 28px 0 4px; }
+
+p, ul, ol, table { margin: 0 0 16px; }
+ul, ol { padding-left: 1.4em; }
+li { margin: 4px 0; }
+
+a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--mint);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+a:hover { background: rgba(31, 203, 159, 0.15); }
+
+strong { font-weight: 800; }
+
+/* 各ページの頭の、ほかのページへの並び（1 つめの段落） */
+main > p:first-of-type { font-size: 0.9rem; color: var(--ink-soft); }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #FFFFFF;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  font-size: 0.95rem;
+  display: block;
+  overflow-x: auto;
+}
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+}
+th { background: #EFEBE1; font-weight: 800; white-space: nowrap; }
+tr:last-child td { border-bottom: none; }
+
+code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.9em; }
+
+footer.site {
+  padding-top: 16px;
+  padding-bottom: 40px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 480px) {
+  body { font-size: 15px; }
+  h1 { font-size: 1.45rem; }
+  .logo img { height: 30px; }
+}
