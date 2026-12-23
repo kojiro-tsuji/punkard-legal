@@ -44,7 +44,7 @@ In-app purchases (themes) are managed by RevenueCat. RevenueCat receives your Pu
 
 ## 6. URL cards
 
-When you create a card with a URL, your device reads that page directly to fetch its title. The site you point to will receive your device's IP address and similar information, as with any browser. Our server is not involved.
+A URL card loads its page only when you flip it open, in the App's built-in browser (the page is not loaded when you create the card). The site will receive your device's IP address and similar information, as with any browser. Our server is not involved.
 
 ## 7. Service providers
 
