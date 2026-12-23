@@ -7,7 +7,7 @@ lang: en
 
 [日本語](privacy.html) ・ [Terms of Use](terms.en.html) ・ [Legal Notice (Japan)](tokushoho.en.html) ・ [Support](support.en.html)
 
-Last updated: 2026-12-18
+Last updated: 2026-12-23
 
 PunKard ("the App") is operated by Kojiro Tsuji, an individual ("the Operator"). This policy explains what data the App handles and why. The Japanese version prevails; this English version is provided for convenience.
 
@@ -36,7 +36,7 @@ When you sign in (with Apple on iPhone, with Google on Android), the following i
 
 ## 4. Calendar
 
-The App writes the time you measured as an event in the calendar you choose (title, times, and a marker in the notes). To avoid writing duplicates and to compile your review statistics, it also reads the list of calendars and events. **Calendar contents are handled only on your device and are not sent to our server or to any third party.**
+The App writes the time you measured as an event in the calendar you choose (title, times, and a marker in the notes). It reads the list of calendars so you can choose where to record, and reads events only to avoid writing duplicates. **Calendar contents are handled only on your device and are not sent to our server or to any third party.**
 
 ## 5. Purchases
 
